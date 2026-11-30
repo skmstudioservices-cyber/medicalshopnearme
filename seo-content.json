@@ -1,0 +1,74 @@
+{
+  "origin": "https://medicalshopnearme.pages.dev",
+  "siteName": "Medical Shops Near Me",
+  "slug": "pharmacy-visit-and-medicine-safety-guide",
+  "categoryLabel": "pharmacy",
+  "kicker": "Pharmacy services and medicine safety",
+  "title": "Choosing a Pharmacy in India: Prescription Checks, Licensed Retailers and Safe Storage",
+  "description": "A practical guide to finding a pharmacy, checking medicine packaging, understanding prescription requirements and storing medicines safely.",
+  "intro": "A nearby pharmacy search is for discovery, not medical advice. Use a qualified health professional for diagnosis and treatment decisions, and check the medicine, label and dispensing details with the pharmacist before leaving the counter.",
+  "guideCardTitle": "Pharmacy guide: prescription checks and medicine safety",
+  "guideCardDescription": "Know what to verify on packaging and how to use official channels for medicine-related questions.",
+  "sections": [
+    {
+      "heading": "Use a licensed pharmacy and follow prescription rules",
+      "body": "Prescription medicines should be dispensed in accordance with applicable rules and a valid prescription from an authorised prescriber. Ask the pharmacy to identify the product, strength, dosage form and manufacturer shown on the pack. Do not substitute a medicine or change a prescribed dose based only on a directory page, advertisement or informal suggestion.",
+      "points": [
+        "Check that the pharmacy displays its licence or registration details as required locally.",
+        "Use a current prescription for medicines that require one.",
+        "Ask the pharmacist to explain the label and storage directions.",
+        "Do not buy loose or unlabelled medicines from an uncertain source."
+      ]
+    },
+    {
+      "heading": "Inspect the pack before accepting a medicine",
+      "body": "Check the medicine name, strength, batch number, expiry date, manufacturer and packaging integrity. The product should match the prescription and the dispensing label. Ask the pharmacist if the pack is damaged, unclear or different from what was prescribed. Keep the invoice and packaging in case a product needs to be traced or reported.",
+      "points": [
+        "Match the name, strength and dosage form to the prescription.",
+        "Check expiry, batch and manufacturer details.",
+        "Do not accept tampered or damaged packaging.",
+        "Keep the purchase invoice and follow storage instructions."
+      ]
+    },
+    {
+      "heading": "Ask about storage, interactions and disposal",
+      "body": "Some products need refrigeration or protection from light and moisture; follow the manufacturer's label. If you take multiple medicines, ask your pharmacist or prescriber about potential interactions and what to do if a dose is missed. Do not share prescription medicines. Return unused or expired products through an appropriate local take-back route where available instead of disposing carelessly.",
+      "points": [
+        "Store medicines exactly as the label instructs.",
+        "Ask a qualified professional before combining medicines or supplements.",
+        "Keep medicines away from children and pets.",
+        "Ask about safe disposal of expired or unused products."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can a pharmacy suggest a substitute for a prescribed medicine?",
+      "a": "Ask the pharmacist to explain the active ingredient, strength and dosage form, and confirm any substitution with the prescriber where required. Do not change treatment on your own."
+    },
+    {
+      "q": "How can I check whether a medicine is expired?",
+      "a": "Inspect the printed expiry date and pack condition before accepting it. Do not use expired, damaged or unlabelled products; ask the pharmacist about a replacement."
+    },
+    {
+      "q": "Should I share my prescription medicine with a family member?",
+      "a": "No. Medicines are prescribed for an individual's circumstances. A qualified health professional should advise on treatment for each person."
+    },
+    {
+      "q": "Where can I check medicine regulatory information in India?",
+      "a": "Use official information from the Central Drugs Standard Control Organisation and your state drug control department. For personal treatment questions, consult a qualified clinician or pharmacist."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Central Drugs Standard Control Organisation",
+      "url": "https://cdsco.gov.in/",
+      "note": "Official medicines regulation and safety information."
+    },
+    {
+      "label": "Pradhan Mantri Bhartiya Janaushadhi Pariyojana",
+      "url": "https://janaushadhi.gov.in/",
+      "note": "Official scheme information for generic medicine outlets."
+    }
+  ]
+}
