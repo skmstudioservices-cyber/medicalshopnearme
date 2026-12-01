@@ -70,5 +70,71 @@
       "url": "https://janaushadhi.gov.in/",
       "note": "Official scheme information for generic medicine outlets."
     }
+  ],
+  "dateModified": "2026-12-01",
+  "relatedGuides": [
+    {
+      "slug": "pharmacy-prescription-and-medicine-label-safety-guide",
+      "kicker": "Practical planning guide",
+      "categoryLabel": "pharmacy",
+      "title": "Using a Pharmacy: Prescription Checks, Medicine Labels and Safe Storage",
+      "description": "A safety-focused pharmacy guide covering valid prescriptions, medicine labels, expiry checks, storage and questions for a pharmacist.",
+      "intro": "A nearby pharmacy listing helps you find a shop, but it does not confirm stock, opening status or whether a medicine is suitable for you. Use a licensed pharmacy, follow a qualified prescriber's instructions and ask the pharmacist when label or storage details are unclear.",
+      "sections": [
+        {
+          "heading": "Use prescriptions and qualified advice",
+          "body": "For prescription medicines, follow the prescription and do not substitute a product or change the dose on your own. Tell the pharmacist about relevant allergies and other medicines. If the prescription is unclear or a medicine appears different from what was prescribed, ask the pharmacist or prescriber before using it.",
+          "points": [
+            "Show the prescription when required and confirm the medicine name and strength.",
+            "Ask before accepting a substitute or different formulation.",
+            "Do not share prescription medicines or change doses without professional advice."
+          ]
+        },
+        {
+          "heading": "Check the label, expiry and packaging",
+          "body": "Before leaving, check the medicine name, strength, form, expiry date, batch details and packaging condition. Make sure the instructions are clear and the quantity matches the prescription. Ask the pharmacist to explain storage or administration instructions that you do not understand.",
+          "points": [
+            "Check the name, strength, expiry and packaging.",
+            "Confirm quantity and label instructions before leaving.",
+            "Ask the pharmacist about unclear directions or storage."
+          ]
+        },
+        {
+          "heading": "Store medicines and handle problems safely",
+          "body": "Follow the package and pharmacist's storage instructions, including any temperature or light requirements. Keep medicines in original packaging and away from children. If you notice a suspected adverse reaction, seek advice from a healthcare professional promptly; for severe symptoms, use emergency services.",
+          "points": [
+            "Store medicines as stated on the label or by the pharmacist.",
+            "Keep medicines away from children and do not use expired products.",
+            "Seek qualified help for suspected reactions or medication errors."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Can a pharmacy listing confirm that a medicine is in stock?",
+          "a": "No. Stock changes. Contact the pharmacy with the exact medicine name, strength and formulation."
+        },
+        {
+          "q": "Can I replace a prescribed medicine with a similar one?",
+          "a": "Ask the pharmacist or prescriber before substituting a medicine or changing its strength or formulation."
+        },
+        {
+          "q": "Should I use a medicine after its expiry date?",
+          "a": "Do not use expired medicine. Ask a pharmacist about safe disposal and an appropriate replacement."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Central Drugs Standard Control Organisation",
+          "url": "https://cdsco.gov.in/",
+          "note": "Official medicines regulation and safety information."
+        },
+        {
+          "label": "Pradhan Mantri Bhartiya Janaushadhi Pariyojana",
+          "url": "https://janaushadhi.gov.in/",
+          "note": "Official scheme information for generic medicine outlets."
+        }
+      ]
+    }
   ]
 }
